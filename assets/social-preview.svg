@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="78%" cy="47%" r="46%">
+      <stop offset="0" stop-color="#809c5b" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#090b0a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="34%" cy="26%" r="74%">
+      <stop offset="0" stop-color="#e9f9ca"/>
+      <stop offset=".35" stop-color="#718a5c"/>
+      <stop offset="1" stop-color="#111a16"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#090b0a"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g fill="none" stroke="#cce7ad" stroke-opacity=".2">
+    <ellipse cx="885" cy="316" rx="248" ry="115" transform="rotate(-27 885 316)"/>
+    <ellipse cx="885" cy="316" rx="282" ry="126" transform="rotate(42 885 316)"/>
+    <ellipse cx="885" cy="316" rx="176" ry="236" transform="rotate(15 885 316)"/>
+  </g>
+  <circle cx="885" cy="316" r="113" fill="url(#orb)" stroke="#e9ffd5" stroke-opacity=".5"/>
+  <circle cx="814" cy="232" r="4" fill="#c5f36b"/>
+  <text x="91" y="187" fill="#c5f36b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">A LIFE IN PROGRESS</text>
+  <text x="85" y="295" fill="#f0f1ec" font-family="Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-5">Turning ambition into</text>
+  <text x="85" y="385" fill="#c5f36b" font-family="Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-5">lasting human impact.</text>
+  <text x="91" y="467" fill="#a2aaa0" font-family="Arial,sans-serif" font-size="21">ASHIK  /  ASPIRING PHILANTHROPIST</text>
+</svg>

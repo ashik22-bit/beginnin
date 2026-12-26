@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashik22-bit.github.io/beginnin/sitemap.xml

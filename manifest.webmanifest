@@ -1,0 +1,17 @@
+{
+  "name": "Ashik — Portfolio",
+  "short_name": "Ashik",
+  "description": "Aspiring philanthropist focused on community, learning, and lasting human impact.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b0a",
+  "theme_color": "#090b0a",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
